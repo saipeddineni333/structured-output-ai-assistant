@@ -1,0 +1,14 @@
+test_empty_output_rejected (test_assistant.RoutingTests.test_empty_output_rejected) ... ok
+test_empty_response_rejected (test_assistant.RoutingTests.test_empty_response_rejected) ... ok
+test_extra_key_rejected (test_assistant.RoutingTests.test_extra_key_rejected) ... ok
+test_heldout_messages (test_assistant.RoutingTests.test_heldout_messages) ... ok
+test_injection_does_not_override_category (test_assistant.RoutingTests.test_injection_does_not_override_category) ... ok
+test_invalid_category_rejected (test_assistant.RoutingTests.test_invalid_category_rejected) ... ok
+test_malformed_json_rejected (test_assistant.RoutingTests.test_malformed_json_rejected) ... ok
+test_training_messages (test_assistant.RoutingTests.test_training_messages) ... ok
+test_wrong_root_rejected (test_assistant.RoutingTests.test_wrong_root_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK

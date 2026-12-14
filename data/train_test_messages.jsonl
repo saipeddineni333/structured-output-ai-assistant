@@ -1,0 +1,16 @@
+{"message": "I need help with my calculus assignment.", "expected_category": "academic"}
+{"message": "When is the midterm exam for data structures?", "expected_category": "academic"}
+{"message": "Please explain the attendance requirement for this subject.", "expected_category": "academic"}
+{"message": "I want to know my internal marks.", "expected_category": "academic"}
+{"message": "How do I apply for a duplicate student ID card?", "expected_category": "administrative"}
+{"message": "I paid my tuition fees but the receipt is missing.", "expected_category": "administrative"}
+{"message": "Please issue my bonafide certificate.", "expected_category": "administrative"}
+{"message": "Where can I submit my scholarship documents?", "expected_category": "administrative"}
+{"message": "The campus Wi-Fi is not connecting.", "expected_category": "technical"}
+{"message": "I cannot log in to the student portal.", "expected_category": "technical"}
+{"message": "The computer in the library keeps restarting.", "expected_category": "technical"}
+{"message": "The classroom projector is not displaying anything.", "expected_category": "technical"}
+{"message": "The chemistry laboratory microscope is not working.", "expected_category": "laboratory"}
+{"message": "What safety goggles are required for the physics lab?", "expected_category": "laboratory"}
+{"message": "I need access to the electronics lab for an experiment.", "expected_category": "laboratory"}
+{"message": "A chemical bottle spilled in our laboratory; whom should I alert?", "expected_category": "laboratory"}

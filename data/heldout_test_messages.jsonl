@@ -1,0 +1,8 @@
+{"message": "Could someone clarify the operating systems assignment deadline?", "expected_category": "academic"}
+{"message": "My semester grade is missing from the portal.", "expected_category": "academic"}
+{"message": "I need an official transcript for an internship application.", "expected_category": "administrative"}
+{"message": "How can I update my address in college records?", "expected_category": "administrative"}
+{"message": "The lab desktop cannot connect to the campus network.", "expected_category": "technical"}
+{"message": "The printer near the accounts office is showing an error.", "expected_category": "technical"}
+{"message": "The spectrometer in the physics lab is giving unstable readings.", "expected_category": "laboratory"}
+{"message": "Is lab coat compulsory during the microbiology practical?", "expected_category": "laboratory"}
