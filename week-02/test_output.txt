@@ -1,0 +1,26 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_blank_and_oversized_prompts_rejected (test_project.ProjectTests.test_blank_and_oversized_prompts_rejected) ... ok
+test_conversations_isolated_and_capped (test_project.ProjectTests.test_conversations_isolated_and_capped) ... ok
+test_cost_estimate_and_negative_boundary (test_project.ProjectTests.test_cost_estimate_and_negative_boundary) ... ok
+test_error_classification (test_project.ProjectTests.test_error_classification) ... ok
+test_interrupted_stream (test_project.ProjectTests.test_interrupted_stream) ... ok
+test_missing_key_fails_locally (test_project.ProjectTests.test_missing_key_fails_locally) ... ok
+test_mock_valid_empty_and_exception_fixtures (test_project.ProjectTests.test_mock_valid_empty_and_exception_fixtures) ... ok
+test_stream_three_chunks (test_project.ProjectTests.test_stream_three_chunks) ... ok
+test_tool_dispatch_allowlist (test_project.ProjectTests.test_tool_dispatch_allowlist) ... ok
+test_unknown_provider_rejected (test_project.ProjectTests.test_unknown_provider_rejected) ... ok
+test_valid_prompt (test_project.ProjectTests.test_valid_prompt) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

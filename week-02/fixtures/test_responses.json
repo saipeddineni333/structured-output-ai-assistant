@@ -1,0 +1,5 @@
+{
+  "valid_text": {"text": "A fixture response.", "status": "success"},
+  "empty_text": {"text": "", "status": "empty"},
+  "exception": {"error": "Simulated provider failure (fixture)."}
+}

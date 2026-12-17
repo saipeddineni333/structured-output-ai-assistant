@@ -1,0 +1,7 @@
+Test,Expected behavior,Actual behavior
+T01,"Unknown provider, blank prompt and oversized prompt are rejected.",Executed; see test_output.txt. All referenced tests passed.
+T02,Two separate histories remain isolated and capped at five turns.,Executed; see test_output.txt. All referenced tests passed.
+T03,Simulated provider failure is visible; missing credentials fail locally.,Executed; see test_output.txt. All referenced tests passed.
+T04,Three async chunks combine and interrupted stream raises an error.,Executed; see test_output.txt. All referenced tests passed.
+T05,Only registered tools are dispatched.,Executed; see test_output.txt. All referenced tests passed.
+T06,"401, 429 and 503 errors are classified.",Executed; see test_output.txt. All referenced tests passed.
